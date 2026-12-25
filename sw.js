@@ -1,4 +1,4 @@
-/* 송쌤과학 AI 보이스 스튜디오 서비스 워커 — GitHub Pages 처럼 머리글을 못 바꾸는 곳에서 교차 출처 격리(COOP/COEP)를 붙여 wasm 여러 스레드를 쓰게 한다. 캐시는 하지 않는다(모델은 Cache Storage 가 따로) */
+/* 송쌤과학 보이스랩 서비스 워커 — GitHub Pages 처럼 머리글을 못 바꾸는 곳에서 교차 출처 격리(COOP/COEP)를 붙여 wasm 여러 스레드를 쓰게 한다. 캐시는 하지 않는다(모델은 Cache Storage 가 따로) */
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()))
 self.addEventListener('fetch', (e) => {
