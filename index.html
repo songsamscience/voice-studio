@@ -15,8 +15,10 @@
 <script>try{var o=localStorage.getItem('ss.theme');if(o&&!localStorage.getItem('ssw-theme'))localStorage.setItem('ssw-theme',o==='dark'?'dark':'light');if(o)localStorage.removeItem('ss.theme');if(localStorage.getItem('ss.rail')==='1')document.documentElement.classList.add('rail-collapsed')}catch(e){}</script>
 <link rel="stylesheet" href="./songsam-ui.css">
 <script src="./songsam-ui.js"></script>
-  <script type="module" crossorigin src="./assets/index-5uryTSTg.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bachy0w7.css">
+<script src="./songsam-news.js"></script>
+<script src="./news.js"></script>
+  <script type="module" crossorigin src="./assets/index-Cv0Pbdvv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ojXz6Dor.css">
 </head>
 <body class="ss-root">
 <div class="ss-work" id="app">
@@ -25,6 +27,7 @@
   <span data-ss-brand data-ss-standalone></span>
   <span class="ss-vr" data-ss-standalone aria-hidden="true"></span>
   <a class="ss-bar__tool" href="./" data-ss-standalone title="처음 화면으로"><span class="ss-mark ss-mark--sm" data-ss-icon="voice"></span><span class="ss-bar__name">보이스랩</span></a>
+  <button class="ss-only-wide" type="button" data-ss-news data-ss-standalone></button>
   <button class="ss-btn ss-btn--icon ss-only-narrow" type="button" data-ss-toggle="rail" aria-label="목소리 묶음 고르기" title="목소리 묶음 고르기"><span data-ss-icon="tools"></span></button>
   <button class="file-current" id="openBtn" type="button" title="글 파일(.txt · .srt) 불러오기 (Ctrl+O)"><i data-lucide="file-text"></i><strong id="scriptName">새 대본</strong></button>
   <span class="pill idle" id="pill" role="status"><span class="live-dot"></span><span id="pillText">읽을 글을 써 주세요</span></span>
@@ -52,6 +55,7 @@
     <button class="rail-item" type="button" data-filter="supertonic:f"><i data-lucide="user-round"></i><span>여성</span><span class="key">8</span><span class="dot"></span></button>
   </section>
   <div class="rail-foot">
+    <div class="rail-news"><button type="button" data-ss-news></button></div>
     <button class="rail-summary" type="button" id="railSummary" title="글 파일(.txt · .srt) 불러오기 (Ctrl+O)"><i data-lucide="file-text"></i><span><strong id="sumText">대본 0줄</strong><small>글 파일 열기 · 끌어 놓기</small></span></button>
     <button class="rail-note" type="button" data-open="help"><i data-lucide="lock"></i><span>글과 소리는 내 기기에서만 처리해요</span></button>
   </div>
